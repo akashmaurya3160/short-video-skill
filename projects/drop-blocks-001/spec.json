@@ -1,0 +1,79 @@
+{
+ "name": "drop-blocks-001",
+ "seed": 11,
+ "gore": false,
+ "end_poll": false,
+ "overlay": {
+  "title": "one_line",
+  "title_typeon": true,
+  "pop": "big"
+ },
+ "tiers": [
+  {
+   "routine": "drop",
+   "count": 1,
+   "title": "1 BLOCK"
+  },
+  {
+   "routine": "drop",
+   "count": 10,
+   "title": "10 BLOCKS"
+  },
+  {
+   "routine": "drop",
+   "count": 100,
+   "title": "100 BLOCKS"
+  },
+  {
+   "routine": "drop",
+   "count": 1000,
+   "title": "1,000 BLOCKS",
+   "tease": "10,000 NEXT?"
+  }
+ ],
+ "concept": {
+  "studio": "midnight",
+  "enemy": "bolt",
+  "outfit": "red",
+  "fingerprint": "1b954c72fbc6",
+  "story": "drop:1|drop:10|drop:100|drop:1000"
+ },
+ "hero": {
+  "skin": "#C68A62",
+  "hair": "#2A1A10",
+  "shirt": "#D8402F",
+  "pants": "#2B2F45",
+  "shoes": "#3A3A3A",
+  "eyes": "#3A5BD0",
+  "brow": "#1F130C",
+  "mouth": "#6B3A2A",
+  "nose": "#A67352"
+ },
+ "enemy": {
+  "skin": "#9AA4B0",
+  "skin_dark": "#6E7884",
+  "robe": "#2F5DA8",
+  "pants": "#22406E",
+  "eyes": "#3AF2FF",
+  "mouth": "#2A3038",
+  "accessory": "antenna",
+  "nose": "none"
+ },
+ "backdrop": {
+  "floor": "#363F70",
+  "wall": "#323A68",
+  "wall_top": "#1A1F3D",
+  "glow": 0.35,
+  "floor_albedo": 0.32,
+  "rim": "#FF4FD8",
+  "accent": "#FF4FD8"
+ },
+ "props": [
+  "#FFD21F",
+  "#35C24A",
+  "#2D7BF4",
+  "#9B4DEB",
+  "#FF5FB0",
+  "#1EC8D8"
+ ]
+}

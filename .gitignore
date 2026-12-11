@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.zip
+projects/*/frames*/
+projects/*/stills*/
+projects/*/work/
+projects/*/out/
+projects/*/node_modules/
+projects/*/vendor/
+*.blend1

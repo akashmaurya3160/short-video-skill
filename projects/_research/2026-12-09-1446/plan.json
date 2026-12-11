@@ -1,0 +1,17 @@
+{
+  "name": "dragon-vs-sniper-002",
+  "tiers": [
+    {"routine": "fail_shred", "armor": "leather", "title": "LEATHER ARMOR", "ending": "apart"},
+    {"routine": "pass_minigun", "armor": "gold", "title": "GOLD ARMOR", "gag": "sparkle", "flair": "crown"},
+    {"routine": "twist_sniper", "armor": "dragon", "title": "DRAGON ARMOR", "studio": "midnight"}
+  ],
+  "studio": "mint",
+  "enemy": "imp",
+  "outfit": "white",
+  "overlay": {"title": "two_line", "title_typeon": true, "pop": "big", "poll": "check_or_x"},
+  "youtube_title": "Can Dragon Armor Survive a Sniper?",
+  "hook": "How did gold survive round 2?!",
+  "hashtags": "#shorts #armor #blocky #animation #dragon #sniper",
+  "why": "Combines Scout #6's festive mint-to-midnight imp duel with Analyst #2's zero-shrink escalation (7.95 -> 9.15 -> 9.54 s) while eliminating every overlap with #001. Leather's 6 chest strips rip off individually before dismemberment in Round 1, red-caped Gold surviving a 40-rps minigun sparks Round 2 disbelief, and Dragon's horned fanged skull + ~80 spiky scales shatter cleanly on midnight indigo right on title promise.",
+  "research": "projects/_research/2026-12-09-1446"
+}

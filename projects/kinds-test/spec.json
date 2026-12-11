@@ -1,0 +1,13 @@
+{
+  "name": "kinds-test",
+  "seed": 11,
+  "tiers": [
+    {"routine": "fail_shotgun", "armor": "chainmail", "title": "CHAINMAIL ARMOR"},
+    {"routine": "pass_smg", "armor": "copper", "title": "COPPER ARMOR"},
+    {"routine": "pass_smg", "armor": "phone", "title": "PHONE ARMOR"},
+    {"routine": "fail_shotgun", "armor": "dragon", "title": "DRAGON ARMOR"},
+    {"routine": "pass_smg", "armor": "emerald", "title": "EMERALD ARMOR"},
+    {"routine": "twist_sniper", "armor": "glass", "title": "GLASS ARMOR",
+     "backdrop": {"floor": "#9A6FD8", "wall": "#8E63CF", "wall_top": "#6A43AE"}}
+  ]
+}

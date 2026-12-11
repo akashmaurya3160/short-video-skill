@@ -1,0 +1,12 @@
+video  04 - Can Minecraft Armor Survive These Liquids [6A4SLHvH5UA].mp4
+length 15.93 s  fps 60.06  size 1080x1920
+cuts   7.53
+sound  36% of the time has sustained mid-band energy (mostly gaps between effects: SFX-led)
+hits   7 (time s, loudness dBFS):
+    1.28    -8.2
+    3.94   -15.5
+    4.03   -13.7
+   10.24   -15.5
+   11.26   -12.2
+   14.32   -14.2
+   14.38   -15.8

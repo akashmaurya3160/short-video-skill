@@ -1,0 +1,11 @@
+{
+  "name": "armor-lineup",
+  "seed": 5,
+  "tiers": [
+    {"routine": "twist_sniper", "armor": "leather", "title": "LEATHER ARMOR"},
+    {"routine": "pass_smg", "armor": "diamond", "title": "DIAMOND ARMOR"},
+    {"routine": "pass_smg", "armor": "iron", "title": "IRON ARMOR"},
+    {"routine": "pass_smg", "armor": "copper", "title": "COPPER ARMOR"},
+    {"routine": "pass_smg", "armor": "chainmail", "title": "CHAINMAIL ARMOR"}
+  ]
+}

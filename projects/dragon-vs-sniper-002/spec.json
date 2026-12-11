@@ -1,0 +1,76 @@
+{
+  "name": "dragon-vs-sniper-002",
+  "seed": 106426,
+  "hero": {
+    "skin": "#C68A62",
+    "hair": "#4A2E18",
+    "shirt": "#EDEDED",
+    "pants": "#3A3F55",
+    "shoes": "#3A3A3A",
+    "eyes": "#3A5BD0",
+    "brow": "#372212",
+    "mouth": "#6B3A2A",
+    "nose": "#A67352"
+  },
+  "enemy": {
+    "skin": "#D2483A",
+    "skin_dark": "#9C2F25",
+    "robe": "#3A2A4A",
+    "pants": "#221830",
+    "eyes": "#FFD23A",
+    "mouth": "#4A1410",
+    "accessory": "horns",
+    "nose": "hook"
+  },
+  "backdrop": {
+    "floor": "#3DB89C",
+    "wall": "#3EAB93",
+    "wall_top": "#277E6B",
+    "glow": 0.35,
+    "floor_albedo": 0.32,
+    "rim": "#FF6B8A",
+    "accent": "#FF6B8A"
+  },
+  "overlay": {
+    "title": "two_line",
+    "title_typeon": true,
+    "pop": "big",
+    "poll": "check_or_x",
+    "progress": true
+  },
+  "gore": false,
+  "tiers": [
+    {
+      "routine": "fail_shred",
+      "armor": "leather",
+      "title": "LEATHER ARMOR",
+      "ending": "launch"
+    },
+    {
+      "routine": "pass_minigun",
+      "armor": "gold",
+      "title": "GOLD ARMOR",
+      "gag": "sparkle",
+      "flair": "crown"
+    },
+    {
+      "routine": "twist_sniper",
+      "armor": "dragon",
+      "title": "DRAGON ARMOR",
+      "backdrop": {
+        "floor": "#363F70",
+        "wall": "#323A68",
+        "wall_top": "#1A1F3D",
+        "rim": "#FF4FD8",
+        "accent": "#FF4FD8"
+      }
+    }
+  ],
+  "concept": {
+    "studio": "mint",
+    "enemy": "imp",
+    "outfit": "white",
+    "fingerprint": "054b255f8c44",
+    "story": "fail_shred:leather|pass_minigun:gold|twist_sniper:dragon"
+  }
+}

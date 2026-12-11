@@ -1,0 +1,67 @@
+{
+  "name": "phone-vs-minigun-001",
+  "seed": 578857,
+  "hero": {
+    "skin": "#D69C74",
+    "hair": "#2A1A10",
+    "shirt": "#2AA79A",
+    "pants": "#5A3A22",
+    "shoes": "#3A3A3A",
+    "eyes": "#3A5BD0",
+    "brow": "#1F130C",
+    "mouth": "#6B3A2A",
+    "nose": "#B38361"
+  },
+  "enemy": {
+    "skin": "#8E6BC4",
+    "skin_dark": "#6A4C98",
+    "robe": "#5A3A22",
+    "pants": "#33221A",
+    "eyes": "#FF3A3A",
+    "mouth": "#3A2450",
+    "accessory": "ears"
+  },
+  "backdrop": {
+    "floor": "#80C04A",
+    "wall": "#78B349",
+    "wall_top": "#4D7F2D",
+    "glow": 0.35,
+    "floor_albedo": 0.32,
+    "rim": "#FF5FA8",
+    "accent": "#FF5FA8"
+  },
+  "overlay": {
+    "title": "two_line",
+    "title_typeon": false,
+    "pop": "snap",
+    "poll": "icon_or",
+    "progress": true
+  },
+  "tiers": [
+    {
+      "routine": "fail_shred",
+      "armor": "glass",
+      "title": "GLASS ARMOR",
+      "ending": "launch"
+    },
+    {
+      "routine": "pass_minigun",
+      "armor": "copper",
+      "title": "COPPER ARMOR",
+      "gag": "soot",
+      "flair": "halo"
+    },
+    {
+      "routine": "pass_smg",
+      "armor": "phone",
+      "title": "BRICK PHONE ARMOR"
+    }
+  ],
+  "concept": {
+    "studio": "lime",
+    "enemy": "gobbo",
+    "outfit": "teal",
+    "fingerprint": "d2e9bb53f364",
+    "story": "fail_shred:glass|pass_minigun:copper|pass_smg:phone"
+  }
+}

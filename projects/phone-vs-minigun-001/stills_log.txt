@@ -1,0 +1,19 @@
+> "C:\Users\akash\Documents\3d animation\blender\blender-4.2.23-windows-x64\blender.exe" -b "C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\work\scene.blend" -P "C:\Users\akash\Documents\short video skill\blocky-3d-shorts\blender\render.py" -- --out "C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\stills" --frames 15,52,75,221,253,291,314,495,528,566,588,620 --pct 50 --samples 8
+RENDER 12 frames -> C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\stills (BLENDER_EEVEE_NEXT, 50%)
+FRAME 15 12.9s
+FRAME 52 2.5s
+FRAME 75 2.5s
+FRAME 221 4.5s
+FRAME 253 10.0s
+FRAME 291 3.2s
+FRAME 314 2.6s
+FRAME 495 3.6s
+FRAME 528 8.8s
+FRAME 566 6.1s
+FRAME 588 3.6s
+FRAME 620 4.8s
+DONE 65s
+> "C:\Program Files\Python310\python.exe" "C:\Users\akash\Documents\short video skill\blocky-3d-shorts\tools\overlay.py" --project "C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001" --stills stills --still-out stills_ui
+OVERLAY 12 stills -> C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\stills_ui
+> "C:\Program Files\Python310\python.exe" "C:\Users\akash\Documents\short video skill\blocky-3d-shorts\tools\sheet.py" --project "C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001" --dir stills_ui --frames 15,52,75,221,253,291,314,495,528,566,588,620 --out "C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\sheet.jpg"
+SHEET 12 cells -> C:\Users\akash\Documents\short video skill\projects\phone-vs-minigun-001\sheet.jpg

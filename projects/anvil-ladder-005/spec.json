@@ -1,0 +1,119 @@
+{
+  "name": "anvil-ladder-005",
+  "seed": 394442,
+  "hero": {
+    "skin": "#C68A62",
+    "hair": "#2A1A10",
+    "shirt": "#D8402F",
+    "pants": "#2B2F45",
+    "shoes": "#3A3A3A",
+    "eyes": "#3A5BD0",
+    "brow": "#1F130C",
+    "mouth": "#6B3A2A",
+    "nose": "#A67352"
+  },
+  "enemy": {
+    "skin": "#E4ECF2",
+    "skin_dark": "#B8C6D2",
+    "robe": "#3E7BC0",
+    "pants": "#2A4E7A",
+    "eyes": "#1E5AFF",
+    "mouth": "#6A7C8C",
+    "accessory": "tophat",
+    "nose": "button"
+  },
+  "backdrop": {
+    "floor": "#4383D4",
+    "wall": "#467BC4",
+    "wall_top": "#2D5392",
+    "glow": 0.35,
+    "floor_albedo": 0.32,
+    "rim": "#FFB04A",
+    "accent": "#FFD34A"
+  },
+  "overlay": {
+    "title": "two_line",
+    "title_typeon": true,
+    "pop": "big",
+    "poll": "x_or_check",
+    "progress": true
+  },
+  "gore": false,
+  "end_poll": true,
+  "tiers": [
+    {
+      "routine": "rung_fail",
+      "armor": "leather",
+      "title": "LEATHER ARMOR",
+      "gun": "anvil",
+      "hearts": [
+        10,
+        0
+      ],
+      "scale": 0.80,
+      "ending": "launch"
+    },
+    {
+      "routine": "rung_fail",
+      "armor": "copper",
+      "title": "COPPER ARMOR",
+      "gun": "anvil",
+      "hearts": [
+        10,
+        0
+      ],
+      "scale": 0.92,
+      "ending": "knockdown"
+    },
+    {
+      "routine": "rung_fail",
+      "armor": "iron",
+      "title": "IRON ARMOR",
+      "gun": "anvil",
+      "hearts": [
+        10,
+        0
+      ],
+      "scale": 1.05,
+      "ending": "knockdown"
+    },
+    {
+      "routine": "rung_fail",
+      "armor": "diamond",
+      "title": "DIAMOND ARMOR",
+      "gun": "anvil",
+      "hearts": [
+        10,
+        0.5,
+        0
+      ],
+      "scale": 1.18,
+      "ending": "shatter"
+    },
+    {
+      "routine": "rung_pass",
+      "armor": "netherite",
+      "title": "NETHERITE ARMOR",
+      "gun": "anvil",
+      "hearts": [
+        10,
+        9
+      ],
+      "scale": 1.32,
+      "backdrop": {
+        "floor": "#363F70",
+        "wall": "#323A68",
+        "wall_top": "#1A1F3D",
+        "rim": "#FF4FD8",
+        "accent": "#FF4FD8"
+      }
+    }
+  ],
+  "concept": {
+    "studio": "ocean",
+    "enemy": "frost",
+    "outfit": "red",
+    "fingerprint": "ab8c5821837b",
+    "story": "rung_fail:leather|rung_fail:copper|rung_fail:iron|rung_fail:diamond|rung_pass:netherite"
+  }
+}

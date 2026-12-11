@@ -1,0 +1,84 @@
+{
+  "name": "drop-blocks-005",
+  "seed": 461431,
+  "hero": {
+    "skin": "#8A5A3C",
+    "hair": "#1E1410",
+    "shirt": "#7CC242",
+    "pants": "#3A3A3A",
+    "shoes": "#3A3A3A",
+    "eyes": "#3A5BD0",
+    "brow": "#160F0C",
+    "mouth": "#6B3A2A",
+    "nose": "#734B32"
+  },
+  "enemy": {
+    "skin": "#F08A2A",
+    "skin_dark": "#C0661A",
+    "robe": "#2E5A2A",
+    "pants": "#1E3A1C",
+    "eyes": "#FFF04A",
+    "mouth": "#5A2A0A",
+    "accessory": "stem",
+    "nose": "none"
+  },
+  "backdrop": {
+    "floor": "#1F4E5F",
+    "wall": "#22566A",
+    "wall_top": "#123441",
+    "glow": 0.35,
+    "floor_albedo": 0.32,
+    "rim": "#FF8A5A",
+    "accent": "#FFE15A"
+  },
+  "overlay": {
+    "title": "one_line",
+    "title_typeon": true,
+    "pop": "big",
+    "progress": true
+  },
+  "gore": false,
+  "end_poll": false,
+  "props": [
+    "#F2334B",
+    "#FF8A1F",
+    "#FFD21F",
+    "#35C24A",
+    "#2D7BF4",
+    "#9B4DEB"
+  ],
+  "tiers": [
+    {
+      "routine": "drop",
+      "armor": "none",
+      "count": 1,
+      "title": "1 BLOCK"
+    },
+    {
+      "routine": "drop",
+      "armor": "none",
+      "count": 20,
+      "title": "20 BLOCKS"
+    },
+    {
+      "routine": "drop",
+      "armor": "none",
+      "count": 200,
+      "title": "200 BLOCKS"
+    },
+    {
+      "routine": "drop",
+      "armor": "none",
+      "count": 2000,
+      "title": "2,000 BLOCKS",
+      "tease": "20,000 NEXT?"
+    }
+  ],
+  "concept": {
+    "studio": "deepsea",
+    "enemy": "pumpo",
+    "outfit": "lime",
+    "fingerprint": "48e41f0ca340",
+    "story": "drop:1|drop:20|drop:200|drop:2000"
+  }
+}

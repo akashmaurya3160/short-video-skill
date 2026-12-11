@@ -1,0 +1,23 @@
+video  03 - Can NOKIA Armor Survive This [htTzEC-VG-0].mp4
+length 19.30 s  fps 60.05  size 1080x1920
+cuts   12.82
+sound  30% of the time has sustained mid-band energy (mostly gaps between effects: SFX-led)
+hits   18 (time s, loudness dBFS):
+    0.93   -13.6
+    1.12   -20.8
+    1.89   -14.4
+    3.39   -16.6
+    6.18   -14.6
+    6.38   -16.5
+    7.52   -12.4
+    7.62   -11.8
+    7.74   -12.7
+    8.29   -12.7
+    8.45   -12.9
+   13.25   -13.0
+   14.85   -12.5
+   14.98   -15.4
+   15.26   -11.8
+   16.22   -12.0
+   17.20   -11.9
+   18.30   -11.6

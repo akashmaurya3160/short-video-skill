@@ -1,0 +1,20 @@
+{
+  "name": "anvil-ladder-005",
+  "tiers": [
+    {"routine": "rung_fail", "armor": "leather", "gun": "anvil", "title": "LEATHER ARMOR", "ending": "launch", "scale": 0.80, "hearts": [10, 0]},
+    {"routine": "rung_fail", "armor": "copper", "gun": "anvil", "title": "COPPER ARMOR", "ending": "knockdown", "scale": 0.92, "hearts": [10, 0]},
+    {"routine": "rung_fail", "armor": "iron", "gun": "anvil", "title": "IRON ARMOR", "ending": "knockdown", "scale": 1.05, "hearts": [10, 0]},
+    {"routine": "rung_fail", "armor": "diamond", "gun": "anvil", "title": "DIAMOND ARMOR", "ending": "shatter", "scale": 1.18, "hearts": [10, 0.5, 0]},
+    {"routine": "rung_pass", "armor": "netherite", "gun": "anvil", "title": "NETHERITE ARMOR", "scale": 1.32, "hearts": [10, 9], "studio": "midnight"}
+  ],
+  "studio": "ocean",
+  "enemy": "frost",
+  "outfit": "red",
+  "gore": false,
+  "overlay": {"title": "two_line", "title_typeon": true, "pop": "big", "poll": "x_or_check"},
+  "youtube_title": "Upgrading Armor vs Falling Anvils",
+  "hook": "TRY 4 survived with HALF A HEART?!",
+  "hashtags": "#shorts #armor #blocky #animation #anvil #upgrade",
+  "why": "Gun-free Upgrade Ladder with F2 falling anvils and F1 10-heart bar matching the 102.99M overhead-hazard formula with a half-heart Diamond shatter near-miss and Netherite karma rebound.",
+  "research": "projects/_research/2026-12-09-1800"
+}

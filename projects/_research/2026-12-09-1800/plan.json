@@ -1,0 +1,21 @@
+{
+  "name": "ladder-vs-sniper-005",
+  "tiers": [
+    {"routine": "rung_fail", "armor": "chainmail", "gun": "sniper", "title": "CHAINMAIL ARMOR", "ending": "launch"},
+    {"routine": "rung_fail", "armor": "copper", "gun": "sniper", "title": "COPPER ARMOR", "ending": "knockdown"},
+    {"routine": "rung_fail", "armor": "iron", "gun": "sniper", "title": "IRON ARMOR", "ending": "launch"},
+    {"routine": "rung_fail", "armor": "emerald", "gun": "sniper", "title": "EMERALD ARMOR", "ending": "knockdown"},
+    {"routine": "rung_fail", "armor": "diamond", "gun": "sniper", "title": "DIAMOND ARMOR", "ending": "shatter"},
+    {"routine": "rung_pass", "armor": "netherite", "gun": "sniper", "title": "NETHERITE ARMOR", "studio": "cherry"}
+  ],
+  "studio": "grape",
+  "enemy": "frost",
+  "outfit": "lime",
+  "gore": false,
+  "overlay": {"title": "two_line", "title_typeon": true, "pop": "big", "poll": "x_or_check"},
+  "youtube_title": "Upgrading 6 Armors vs 1 Sniper?",
+  "hook": "Wait... Diamond didn't even survive TRY 5?!",
+  "hashtags": "#shorts #armor #blocky #animation #sniper #upgrade",
+  "why": "First Upgrade Ladder in history.jsonl, adapting TDC's 102.99M/30.36M ladder grammar at the 22 s 10M+ median with zero blood, an unused frost/lime/grape-to-cherry palette, and a Diamond TRY 5 shatter surprise.",
+  "research": "projects/_research/2026-12-09-1800"
+}

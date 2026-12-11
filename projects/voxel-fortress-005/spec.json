@@ -1,0 +1,10 @@
+{
+  "name": "voxel-fortress-005",
+  "lines": ["block by block", "fortress."],
+  "template": "template.html",
+  "duration": 16.0,
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "tiers": [],
+  "out": "out/voxel-fortress-005.mp4"
+}

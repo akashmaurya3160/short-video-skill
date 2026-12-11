@@ -1,0 +1,24 @@
+video  05 - Can Minecraft Iron Man Armor Survive The TEST [nOAEsxWypVE].mp4
+length 21.08 s  fps 60.05  size 1080x1920
+cuts   none (locked shot)
+sound  26% of the time has sustained mid-band energy (mostly gaps between effects: SFX-led)
+hits   19 (time s, loudness dBFS):
+    1.14   -14.6
+    1.28   -13.8
+    1.70   -14.9
+    5.98   -10.8
+    6.10   -16.3
+    6.26   -10.6
+    6.38   -17.2
+    6.90   -10.6
+    7.02   -18.9
+    8.45    -9.3
+    8.53   -13.1
+    8.69   -13.3
+    9.42   -15.7
+    9.55   -11.8
+   10.02   -13.1
+   10.13   -10.7
+   14.27   -16.2
+   16.18    -8.9
+   18.62    -8.9

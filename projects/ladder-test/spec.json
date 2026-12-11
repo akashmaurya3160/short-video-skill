@@ -1,0 +1,40 @@
+{
+  "name": "ladder-test",
+  "seed": 5,
+  "overlay": {
+    "title": "two_line",
+    "title_typeon": true,
+    "pop": "big",
+    "poll": "x_or_check"
+  },
+  "tiers": [
+    {
+      "routine": "rung_fail",
+      "armor": "leather",
+      "gun": "shotgun",
+      "ending": "launch",
+      "title": "LEATHER ARMOR"
+    },
+    {
+      "routine": "rung_fail",
+      "armor": "chainmail",
+      "gun": "shotgun",
+      "ending": "knockdown",
+      "title": "CHAINMAIL ARMOR"
+    },
+    {
+      "routine": "rung_fail",
+      "armor": "iron",
+      "gun": "shotgun",
+      "ending": "shatter",
+      "title": "IRON ARMOR"
+    },
+    {
+      "routine": "rung_pass",
+      "armor": "diamond",
+      "gun": "shotgun",
+      "title": "DIAMOND ARMOR"
+    }
+  ],
+  "reference_video": "C:/Users/akash/Documents/short video skill/reference videos/02 - Can Netherite Armor Stop a TANK [bGmJTm94_vk].mp4"
+}
